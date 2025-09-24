@@ -6,7 +6,7 @@ namespace LibCalc
         public static int DiffMas(int[] mas)
         {
             int d = mas[0];
-            for (int i = 0; i < mas.Length; i++)
+            for (int i = 1; i < mas.Length; i++)
             {
                 d -= mas[i];
             }

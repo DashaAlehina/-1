@@ -47,7 +47,7 @@ namespace пр1
             else MessageBox.Show("Введите число");
         }
 
-        private void btnCalc_Click(object sender, RoutedEventArgs e)
+        private void btnCalc_Click(object sender, RoutedEventArgs e) //он что то считает, и это вроде правильно
         {
             if (mas != null)
             {
@@ -87,3 +87,4 @@ namespace пр1
         }
     }
 }
+//программа крутая, и теперь она работает правильно
