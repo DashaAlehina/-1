@@ -1,0 +1,22 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\1library\LibMas.csproj" />
+    <ProjectReference Include="..\LibCalc\LibCalc.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="LibCalc">
+      <HintPath>..\..\..\..\..\source\repos\LibCalc\LibCalc\bin\Debug\net8.0-windows\LibCalc.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>
